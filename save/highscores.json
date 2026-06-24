@@ -1,0 +1,37 @@
+{
+    "highscore": 5556,
+    "coins_total": 573,
+    "unlocked_characters": [
+        "Jake"
+    ],
+    "hoverboards_count": 1,
+    "missions": [
+        {
+            "id": "coins_run",
+            "description": "Collect 80 coins in a run",
+            "target": 80,
+            "current": 67,
+            "reward": 150,
+            "reward_type": "coins",
+            "completed": false
+        },
+        {
+            "id": "distance_run",
+            "description": "Run 1000 meters in a run",
+            "target": 1000,
+            "current": 287,
+            "reward": 200,
+            "reward_type": "coins",
+            "completed": false
+        },
+        {
+            "id": "hoverboard_use",
+            "description": "Use 3 hoverboards in a run",
+            "target": 3,
+            "current": 0,
+            "reward": 5,
+            "reward_type": "hoverboards",
+            "completed": false
+        }
+    ]
+}
